@@ -1,0 +1,29 @@
+# qmake / Qt build outputs
+build/
+build-*/
+*.pro.user
+*.pro.user.*
+Makefile*
+.qmake.stash
+moc_*
+ui_*
+qrc_*
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Test and debug outputs
+*.log
+*.dmp
+*.stackdump
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
