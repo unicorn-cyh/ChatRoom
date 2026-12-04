@@ -19,6 +19,7 @@ class ClientWindow : public QMainWindow
 
 public:
     explicit ClientWindow(QWidget *parent = nullptr);
+    void autoConnect(const QString &host, quint16 port, const QString &name);
 
 private slots:
     void connectToServer();

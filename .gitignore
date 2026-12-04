@@ -3,6 +3,8 @@ build/
 build-*/
 *.pro.user
 *.pro.user.*
+.qtcreator/
+.workbuddy/
 Makefile*
 .qmake.stash
 moc_*

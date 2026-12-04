@@ -46,6 +46,12 @@ ServerWindow::ServerWindow(QWidget *parent)
     refreshThreadStatus();
 }
 
+void ServerWindow::autoStart(quint16 port)
+{
+    m_portSpin->setValue(port);
+    startServer();
+}
+
 void ServerWindow::buildInterface()
 {
     setWindowTitle(QStringLiteral("多线程聊天室 - 服务器"));

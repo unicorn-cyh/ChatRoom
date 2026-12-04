@@ -47,6 +47,14 @@ ClientWindow::ClientWindow(QWidget *parent)
     updateControls();
 }
 
+void ClientWindow::autoConnect(const QString &host, quint16 port, const QString &name)
+{
+    m_addressEdit->setText(host);
+    m_portSpin->setValue(port);
+    m_nameEdit->setText(name);
+    connectToServer();
+}
+
 void ClientWindow::buildInterface()
 {
     setWindowTitle(QStringLiteral("多线程聊天室 - 客户端"));

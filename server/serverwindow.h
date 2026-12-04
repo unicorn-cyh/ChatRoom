@@ -19,6 +19,7 @@ class ServerWindow : public QMainWindow
 
 public:
     explicit ServerWindow(QWidget *parent = nullptr);
+    void autoStart(quint16 port);
 
 private slots:
     void startServer();
