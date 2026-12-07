@@ -1,0 +1,17 @@
+实验4 多线程程序设计 — 集成测试运行日志
+日期：2026-12-07
+环境：Windows / Qt 6.11.2 MinGW 64-bit / QTest
+命令：tst_ChatServer.exe -o -,txt
+说明：覆盖多客户端广播、私聊、用户列表一致性、快速消息、停止重连、重复昵称与线程池饱和场景。
+
+--- 测试原始输出 ---
+********* Start testing of ChatServerTest *********
+Config: Using QtTest library 6.11.2, Qt 6.11.2 (x86_64-little_endian-llp64 shared (dynamic) release build; by GCC 13.1.0), windows 11
+PASS   : ChatServerTest::initTestCase()
+PASS   : ChatServerTest::multiClientBroadcastPrivateAndDisconnect()
+PASS   : ChatServerTest::rapidMessagesAndServerRestart()
+PASS   : ChatServerTest::duplicateNameIsRejected()
+PASS   : ChatServerTest::threadPoolSaturationIsReported()
+PASS   : ChatServerTest::cleanupTestCase()
+Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 3255ms
+********* Finished testing of ChatServerTest *********
